@@ -1,12 +1,10 @@
-Olá, eu sou a **raffaela pupoh** 👋
+### Olá! Eu sou a Raphaela
 
-Trabalho com **Infraestrutura de Sistemas**. Na prática, isso quer dizer que eu cuido da base que faz o computador funcionar: o sistema, a rede e as tarefas do dia a dia.
+Estudante de **Análise e Desenvolvimento de Sistemas (PUCRS)** construindo prática real em **Infraestrutura de Sistemas Computacionais** — um comando por vez.
 
-Aqui você vai me ver trabalhando com:
-- **Linux e terminal** — um comando por vez, sem pressa e sem mistério
-- **Redes** — conexão, Wi-Fi e o caminho que a internet faz até chegar em você
-- **Automação** — deixar o computador fazer sozinho o que é repetitivo
+Documentando testes, diagnósticos e soluções passo a passo sem enrolação:
+- **Sistemas & Terminal:** Linux (Ubuntu / WSL2), macOS e Windows
+- **Foco:** Redes, troubleshooting, linha de comando e fundamentos de DevOps
+- **Método:** Primeiro entender o que o comando faz, depois aplicar em problemas reais
 
-Estudo Análise e Desenvolvimento de Sistemas na PUCRS e compartilho minha prática aqui e nos meus vídeos, para você aprender junto comigo.
-
-Um comando por vez ›_
+Se você também está perdendo o medo do terminal, fique à vontade para explorar os repositórios.
