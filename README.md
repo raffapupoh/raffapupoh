@@ -1,19 +1,19 @@
 # Olá, eu sou a Raffaela Pupoh! 👋💻
 
-Estudante de Análise e Desenvolvimento de Sistemas (PUCRS) e entusiasta de Infraestrutura de Sistemas Computacionais, Linux, redes e diagnóstico de problemas reais — um comando por vez.
-Programadora autodidata desde 2016, passei pelo front-end, back-end e segurança (Kali Linux), e hoje foco em entender o computador por dentro e documentar soluções práticas que realmente funcionam no dia a dia.
+Dev & Instrutora de Infraestrutura e estudante de Análise e Desenvolvimento de Sistemas (PUCRS). Construo minha prática em tecnologia de forma autodidata desde 2016, focando em Terminal Ubuntu, redes e diagnóstico de sistemas — um comando por vez.
 
 ## 🛠️ O que você encontra por aqui
 
-• Scripts & Automação: Códigos em Shell Script (Bash), PowerShell e utilitários usados nos tutoriais do meu canal no YouTube.
-• Infraestrutura & Diagnóstico: Anotações práticas sobre Linux (Ubuntu), Windows, macOS, gerenciamento de processos e redes.
+• Guias de Terminal Ubuntu: Comandos essenciais, gerenciamento de processos, monitoramento de disco/memória e diagnóstico na prática usados nos vídeos do meu canal no YouTube.
+• Infraestrutura & Redes: Anotações técnicas, estudos de arquitetura de sistemas e resolução de problemas reais.
 • Educação & Lógica: Materiais de apoio sobre fundamentos de computação e pseudocódigo.
 
-## 🐜 Projeto Autoral: NeuroCode
+## 🧠 Projeto Educacional: NeuroCode
 
-Sou autora do livro ilustrado NeuroCode — Livro 1: O algoritmo da formiguinha Fofô (lançamento em 10/02/2027 na Amazon), criado para ensinar lógica de programação (algoritmo, variáveis, operadores, loops e funções) em pseudocódigo simples e visual para crianças — especialmente atípicas — sem exigir resposta verbal.
+Fundadora do NeuroCode, iniciativa que une Neurociência, Computação e Lógica de Programação. Autora da coleção de livros ilustrados NeuroCode (Livro 1: O algoritmo da formiguinha Fofô — lançamento em 10/02/2027 na Amazon), desenvolvida para ensinar lógica visualmente e sem exigir resposta verbal.
 
-## 🌐 Onde me encontrar
+## 🌐 Onde acompanhar meu trabalho
 
-• 🎥 YouTube (Tutoriais na prática): youtube.com/@raffapupoh
+• 🎥 YouTube (Infraestrutura & Terminal Ubuntu): youtube.com/@raffapupoh
+• 🧠 Kwai (NeuroCode — Neurociência & Lógica): @raffapupoh
 • 🔗 Todos os links e pré-venda do livro: beacons.ai/raffapupoh
