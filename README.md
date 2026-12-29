@@ -1,21 +1,19 @@
-### Hello, eu sou a Rafaella Pupoh 💻🐌
+# Olá, eu sou a Raffaela Pupoh! 👋💻
 
-Programadora autodidata desde 2016 e estudante de **Análise e Desenvolvimento de Sistemas** (PUCRS), com foco em **Infraestrutura de Sistemas Computacionais** e interesse em **Neurociência da Computação**.
+Estudante de Análise e Desenvolvimento de Sistemas (PUCRS) e entusiasta de Infraestrutura de Sistemas Computacionais, Linux, redes e diagnóstico de problemas reais — um comando por vez.
+Programadora autodidata desde 2016, passei pelo front-end, back-end e segurança (Kali Linux), e hoje foco em entender o computador por dentro e documentar soluções práticas que realmente funcionam no dia a dia.
 
-Gosto de entender o que acontece por baixo dos panos — do sistema operacional à rede. Prefiro trabalhar direto no terminal, investigando falhas, lendo logs e testando soluções práticas em vez de depender só de interface gráfica.
+## 🛠️ O que você encontra por aqui
 
----
+• Scripts & Automação: Códigos em Shell Script (Bash), PowerShell e utilitários usados nos tutoriais do meu canal no YouTube.
+• Infraestrutura & Diagnóstico: Anotações práticas sobre Linux (Ubuntu), Windows, macOS, gerenciamento de processos e redes.
+• Educação & Lógica: Materiais de apoio sobre fundamentos de computação e pseudocódigo.
 
-#### 🔧 Ambiente e ferramentas
-- **Sistemas & Terminal:** Linux (Ubuntu via WSL2, Kali Linux), Windows e macOS
-- **Infraestrutura:** redes de computadores, troubleshooting, leitura de logs e fundamentos de DevOps
-- **Base de código:** Python, JavaScript, C, SQL, HTML5/CSS3 e Git
+## 🐜 Projeto Autoral: NeuroCode
 
-#### 🧠 O que estudo e construo
-- **Diagnósticos e automação em linha de comando:** scripts práticos, análise de sistema e resolução de problemas em ambiente real
-- **Segurança e redes:** testes controlados, análise de pacotes e comportamento de protocolos
-- **Educação tecnológica inclusiva:** ensino de lógica de programação com pseudocódigo e palavras de ação em inglês — *um comando por vez*
+Sou autora do livro ilustrado NeuroCode — Livro 1: O algoritmo da formiguinha Fofô (lançamento em 10/02/2027 na Amazon), criado para ensinar lógica de programação (algoritmo, variáveis, operadores, loops e funções) em pseudocódigo simples e visual para crianças — especialmente atípicas — sem exigir resposta verbal.
 
----
+## 🌐 Onde me encontrar
 
-> *Um comando por vez — como um caracol que chega lá.* 💻🐌
+• 🎥 YouTube (Tutoriais na prática): youtube.com/@raffapupoh
+• 🔗 Todos os links e pré-venda do livro: beacons.ai/raffapupoh
