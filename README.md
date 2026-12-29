@@ -1,11 +1,21 @@
-### Olá! Eu sou a Raphaela
+### Hello, eu sou a Rafaella Pupoh 💻🐌
 
-Estudante de **Análise e Desenvolvimento de Sistemas (PUCRS)** construindo prática real em **Infraestrutura de Sistemas Computacionais** — um comando por vez.
+Programadora autodidata desde 2016 e estudante de **Análise e Desenvolvimento de Sistemas** (PUCRS), com foco em **Infraestrutura de Sistemas Computacionais** e interesse em **Neurociência da Computação**.
 
-Documentando testes, diagnósticos e soluções passo a passo sem enrolação:
-- **Sistemas & Terminal:** Linux (Ubuntu / WSL2), macOS e Windows
-- **Foco:** Redes, troubleshooting, linha de comando e fundamentos de DevOps
-- **Base:** Autodidata em programação desde 2016 — front-end, back-end, segurança e Kali Linux
-- **Método:** Primeiro entender o que o comando faz, depois aplicar em problemas reais
+Gosto de entender o que acontece por baixo dos panos — do sistema operacional à rede. Prefiro trabalhar direto no terminal, investigando falhas, lendo logs e testando soluções práticas em vez de depender só de interface gráfica.
 
-Se você também está perdendo o medo do terminal, fique à vontade para explorar os repositórios.
+---
+
+#### 🔧 Ambiente e ferramentas
+- **Sistemas & Terminal:** Linux (Ubuntu via WSL2, Kali Linux), Windows e macOS
+- **Infraestrutura:** redes de computadores, troubleshooting, leitura de logs e fundamentos de DevOps
+- **Base de código:** Python, JavaScript, C, SQL, HTML5/CSS3 e Git
+
+#### 🧠 O que estudo e construo
+- **Diagnósticos e automação em linha de comando:** scripts práticos, análise de sistema e resolução de problemas em ambiente real
+- **Segurança e redes:** testes controlados, análise de pacotes e comportamento de protocolos
+- **Educação tecnológica inclusiva:** ensino de lógica de programação com pseudocódigo e palavras de ação em inglês — *um comando por vez*
+
+---
+
+> *Um comando por vez — como um caracol que chega lá.* 💻🐌
