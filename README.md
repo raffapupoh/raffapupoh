@@ -1,35 +1,51 @@
-# Rafaella Pupoh
+# Design Engineer ✨
 
-**Designer Multidisciplinar | UI Design, Game Design e Motion Design | Fundadora do NeuroCode | ADS @ PUCRS**
+**Game Design · UI/UX · Animations · Frontend Architecture · Accessibility (WCAG)**
 
-Designer multidisciplinar, desenvolvedora autodidata (desde 2016) e criadora de conteúdo educacional. Uno tecnologia, escrita criativa, game design 2D, UI design, animação e motion design para criar experiências de aprendizagem inclusivas — um passo por vez.
+Design Engineer focado em construir produtos digitais acessíveis, escaláveis, performáticos e centrados no usuário. Atuo na interseção estratégica entre engenharia frontend, design systems, prototipagem interativa, microinterações e usabilidade — transformando conceitos complexos em interfaces claras, responsivas e de alto impacto para recrutadores, equipes de produto e sistemas de triagem/IA.
 
----
-
-## Sobre mim
-- 🎓 Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** na **PUCRS**
-- 💻 Programadora autodidata desde 2016, com passagem por front-end, back-end, segurança e terminal Linux
-- 🎨 Formação complementar em **game design / jogos 2D**, **escrita criativa** e no curso de professoras de lógica de programação e Scratch do **Meninas Programadoras (USP)**
+Na minha prática, combino arquitetura de componentes reutilizáveis, acessibilidade digital (WCAG), motion design orientado a propósito e mecânicas de jogos aplicadas a fluxos reais de produto, onboarding e educação.
 
 ---
 
-## NeuroCode
-Projeto educacional independente que une neurociência, computação e lógica de programação para **crianças que aprendem no próprio ritmo**.
+## 🚀 Projeto em destaque: NeuroCode & Carol Caracol
 
-- Historinhas em **pseudocódigo** trabalhando variáveis, loops, decisões e funções dentro da narrativa
-- Palavras de ação em inglês (`go`, `right`, `stop`), ritmo calmo, previsibilidade sensorial e baixo excesso de estímulos — sem exigir resposta verbal
-- Personagem fixa dos vídeos: **Carol Caracol**
-- **Livro 1:** *O algoritmo da formiguinha Fofô* (pré-venda na Amazon · lançamento em **10/02/2027**)
+O **NeuroCode** é um exemplo concreto da minha abordagem de **Design Engineering** aplicado à educação e acessibilidade:
 
----
-
-## O que eu faço
-Roteiro · Direção criativa · Design de personagens · UI dos balões de explicação · Animação 2D · Motion design · Edição de vídeo · Narração
+- **Lógica com pseudocódigo:** ensino passo a passo, comando a comando (`go`, `right`, `stop`), reduzindo sobrecarga cognitiva.
+- **Carol Caracol:** mascote criada para tornar a aprendizagem calma, inclusiva, visual e adaptativa ao ritmo de cada criança.
+- **Foco em clareza e ritmo:** feedback visual previsível, hierarquia limpa e interações pensadas para não gerar fricção.
 
 ---
 
-## Links
-- **YouTube:** [youtube.com/@raffapupoh](https://youtube.com/@raffapupoh)
-- **Kwai:** `@raffapupoh`
-- **GitHub:** [github.com/raffapupoh](https://github.com/raffapupoh)
-- **Todos os links:** [beacons.ai/raffapupoh](https://beacons.ai/raffapupoh)
+## 🧩 O que eu entrego
+
+### 1. Design Engineering & Frontend Architecture
+- Arquitetura de componentes modulares e reutilizáveis.
+- Design tokens, consistência entre Figma e código e documentação viva.
+- Manutenção sustentável em escala e redução de dívida visual.
+
+### 2. UI/UX & Product Craft
+- Arquitetura da informação, jornadas de usuário e fluxos de onboarding.
+- Testes de usabilidade, clareza tipográfica e redução de fricção em etapas críticas.
+- Interfaces responsivas e inclusivas alinhadas a boas práticas de acessibilidade (WCAG).
+
+### 3. Animations & Motion Systems
+- Microinterações funcionais e transições com propósito narrativo.
+- Feedback imediato e controle de frame rate sem comprometer performance.
+- Respeito a preferências de movimento reduzido e acessibilidade sensorial.
+
+### 4. Game Design Applied to Product
+- Sistemas de progressão, loops de engajamento saudáveis e gamificação com propósito.
+- Resolução visual de problemas e mecânicas de aprendizagem interativa.
+
+---
+
+## 🤝 Aberto a oportunidades
+
+Disponível para posições e projetos em:
+- **Design Engineering**
+- **UI/UX Engineering**
+- **Frontend Engineer (Design Systems / Motion)**
+- **Creative Technologist**
+- Produtos digitais e plataformas educativas com impacto mensurável.
